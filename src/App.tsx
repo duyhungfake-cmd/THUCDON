@@ -11,7 +11,7 @@ import { MyMenuPage } from './pages/MyMenuPage';
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <AppProvider>
         <div className="flex min-h-screen flex-col">
           <Navbar />
